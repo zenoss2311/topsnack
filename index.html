@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TOP SNACK</title><style>
+body{margin:0;font-family:Arial;background:#f5f5f5;overflow:hidden}
+#opening{height:100vh;background:linear-gradient(#8fd3ff,#fff);position:relative}
+.market{position:absolute;top:120px;right:8%;font-size:40px}
+.shop{position:absolute;top:180px;left:40%;background:#d22;color:#fff;padding:18px;border-radius:10px;font-size:34px}
+#person{position:absolute;bottom:100px;left:-40px;font-size:64px;animation:walk 8s linear forwards}
+.crowd{position:absolute;top:270px;left:44%;font-size:28px}
+@keyframes walk{to{left:44%}}
+#article{display:none;padding:40px;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.card{background:#fff;padding:16px;border-radius:10px;box-shadow:0 2px 8px #0002}
+</style></head><body>
+<div id="opening"><div class="market">🏪 PASAR</div><div class="shop">TOP SNACK</div><div id="person">🚶</div><div class="crowd">👨‍👩‍👧 👩 🧒 👨 👵</div></div>
+<section id="article"><h1>TOP SNACK</h1><p>Selamat datang di TOP SNACK, toko yang berada di depan pasar dengan suasana ramai dan nyaman. Pengunjung dapat berbelanja berbagai kebutuhan sekaligus menikmati makanan siap santap.</p><p>Tersedia aneka mainan, peralatan memancing, kebab, burger, dan pizza mini. Penataan toko dibuat rapi sehingga pelanggan mudah menemukan produk yang diinginkan.</p><div class="cards"><div class="card">🧸 Mainan</div><div class="card">🎣 Peralatan Memancing</div><div class="card">🌯 Kebab</div><div class="card">🍔 Burger</div><div class="card">🍕 Pizza Mini</div></div></section>
+<script>setTimeout(()=>{opening.style.display='none';article.style.display='block';document.body.style.overflow='auto';},8500);</script>
+</body></html>
